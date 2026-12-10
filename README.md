@@ -23,11 +23,11 @@ Dieses Repository stellt die KI-Assistenten des Instituts für Informations-, Te
 
 **Weg 2 – ChatGPT Free / Plus (über Projekte)**
 
-Legen Sie ein neues Projekt an, kopieren Sie den Inhalt von [`SKILL.md`](skills/rechtsmentor/SKILL.md) (ohne den Kopfbereich zwischen den `---`-Zeilen) in die Projektanweisungen und laden Sie die Dateien aus [`references/`](skills/rechtsmentor/references) als Projektdateien hoch.
+Legen Sie ein neues Projekt an, kopieren Sie den Inhalt von [`SKILL.md`](skills/rechtsmentor/SKILL.md) (ohne den Kopfbereich zwischen den `---`-Zeilen) in die Projektanweisungen und laden Sie die Datei [`references/leitlinien.md`](skills/rechtsmentor/references/leitlinien.md) als Projektdatei hoch. Damit bleiben im kostenlosen Tarif vier Plätze für eigene Dokumente frei, etwa die zu prüfende Arbeit.
 
 **Weg 3 – Universell / Uni-KI-Portal**
 
-Kopieren Sie den Inhalt der `SKILL.md` als Startprompt in Ihr KI-Werkzeug und fügen Sie bei Bedarf die passende Datei aus `references/` an.
+Kopieren Sie den Inhalt der `SKILL.md` als Startprompt in Ihr KI-Werkzeug und fügen Sie bei Bedarf die Datei `references/leitlinien.md` an.
 
 ## Aufbau
 
@@ -35,7 +35,8 @@ Kopieren Sie den Inhalt der `SKILL.md` als Startprompt in Ihr KI-Werkzeug und f�
 skills/
 └── rechtsmentor/
     ├── SKILL.md          # Anweisungen des Assistenten
-    └── references/       # Leitlinien für Votum, Zitation, Literaturverzeichnis, Seminar, Präsentation
+    └── references/
+        └── leitlinien.md # Leitlinien für Votum, Literaturverzeichnis, Zitation, Seminar, Präsentation
 ```
 
 ## Wichtige Hinweise
